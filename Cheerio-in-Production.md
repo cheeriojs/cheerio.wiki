@@ -3,3 +3,7 @@
 - [Walmart](http://www.walmart.com/)
 - [Cloudup](http://cloudup.com)
 - [Kimono](https://www.kimonolabs.com/)
+
+## Libraries Built with cheerio
+
+- [Backbone.LayoutManager](https://github.com/tbranyen/backbone.layoutmanager)
