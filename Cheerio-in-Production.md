@@ -5,6 +5,8 @@
 - [Kimono](https://www.kimonolabs.com/)
 - [Courseoff](https://courseoff.com)
 - [Iframely](https://iframely.com)
+- [Wingmen Online Marketing](https://wngmn.de)
+- [Justus Blümer](http://www.justusbluemer.de)
 
 ## Libraries Built with cheerio
 
