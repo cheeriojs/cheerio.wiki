@@ -11,6 +11,7 @@
 
 - [Backbone.LayoutManager](https://github.com/tbranyen/backbone.layoutmanager)
 - [itteco/iframely](https://github.com/itteco/iframely) is the library behind Iframely
+
 ---
 
 Feel free to add your company or library using cheerio!
