@@ -7,7 +7,7 @@
 - [Iframely](https://iframely.com) provides responsive embeds and unified meta over API that covers thousands domains
 - [Wingmen Online Marketing](https://wngmn.de)
 - [Justus Blümer](http://www.justusbluemer.de)
-- [Higher Ed Careers Canada](http://higheredcareers.ca)
+- [Higher Ed Careers Canada](http://higheredcareers.ca) uses Cheerio automatically to verify details about job postings and to add "nofollow" to links in submitted HTML.
 
 ## Libraries Built with cheerio
 
