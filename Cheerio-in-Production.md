@@ -7,6 +7,7 @@
 - [Iframely](https://iframely.com)
 - [Wingmen Online Marketing](https://wngmn.de)
 - [Justus Blümer](http://www.justusbluemer.de)
+- [Higher Ed Careers Canada](http://higheredcareers.ca)
 
 ## Libraries Built with cheerio
 
