@@ -3,7 +3,7 @@
 - [Walmart](http://www.walmart.com/)
 - [Cloudup](http://cloudup.com)
 - [Kimono](https://www.kimonolabs.com/)
-- [Courseoff](https://courseoff.com)
+- [Courseoff](https://courseoff.com) uses cheerio to scrape college course catalogs and schedule listings
 - [Iframely](https://iframely.com) provides responsive embeds and unified meta over API that covers thousands domains
 - [Wingmen Online Marketing](https://wngmn.de)
 - [Justus Blümer](http://www.justusbluemer.de)
