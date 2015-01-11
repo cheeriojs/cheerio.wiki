@@ -4,13 +4,13 @@
 - [Cloudup](http://cloudup.com)
 - [Kimono](https://www.kimonolabs.com/)
 - [Courseoff](https://courseoff.com) uses cheerio to scrape college course catalogs and schedule listings
-- [Iframely](https://iframely.com) (source code: [itteco/iframely](https://github.com/itteco/iframely)) uses cheerio to parse specific domains and generic patterns, such as microformats or oEmbed. Plus, to analyze detected embed codes, make it responsive, check SSL support, etc.
+- [Iframely](https://iframely.com) uses cheerio to parse specific domains and generic patterns, such as microformats or oEmbed. Plus, to analyze detected embed codes, make it responsive, check SSL support, etc.
 - [Higher Ed Careers Canada](http://higheredcareers.ca) uses Cheerio automatically to verify details about job postings and to add "nofollow" to links in submitted HTML.
 
 ## Libraries Built with cheerio
 
 - [Backbone.LayoutManager](https://github.com/tbranyen/backbone.layoutmanager)
-
+- [itteco/iframely](https://github.com/itteco/iframely) is the library behind Iframely
 ---
 
 Feel free to add your company or library using cheerio!
