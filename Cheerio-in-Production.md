@@ -14,6 +14,6 @@
 - [itteco/iframely](https://github.com/itteco/iframely) is the library behind Iframely
 - [fruit-loops](https://github.com/walmartlabs/fruit-loops) Walmart's isomorphic javascript environment
 - [CheerioBin](http://www.cheeriobin.intesso.com/) run Cheerio and jQuery commands simultaneously
----
 
+---
 Feel free to add your company or library using cheerio!
