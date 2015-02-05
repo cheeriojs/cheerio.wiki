@@ -1,14 +1,15 @@
 # Companies using cheerio in production
 
 - [Walmart](http://mobile.walmart.com/) uses Cheerio to host the server rendering of its mobile website
-- [Cloudup](http://cloudup.com)
-- [Kimono](https://www.kimonolabs.com/)
+- [Cloudup](http://cloudup.com) uses Cheerio to provide a better viewing experience for certain websites
+- [Kimono](https://www.kimonolabs.com/) uses Cheerio to parse the scraped websites
 - [Courseoff](https://courseoff.com) uses cheerio to scrape college course catalogs and schedule listings
 - [Iframely](https://iframely.com) uses cheerio to parse specific domains and generic patterns, such as microformats or oEmbed. Plus, to analyze detected embed codes, make it responsive, check SSL support, etc.
 - [Higher Ed Careers Canada](http://higheredcareers.ca) uses Cheerio automatically to verify details about job postings and to add "nofollow" to links in submitted HTML.
 
 ## Libraries Built with cheerio
 
+- [x-ray](https://github.com/lapwinglabs/x-ray)
 - [Backbone.LayoutManager](https://github.com/tbranyen/backbone.layoutmanager)
 - [itteco/iframely](https://github.com/itteco/iframely) is the library behind Iframely
 - [fruit-loops](https://github.com/walmartlabs/fruit-loops) Walmart's isomorphic javascript environment
