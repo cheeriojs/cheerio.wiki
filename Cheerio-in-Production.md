@@ -14,6 +14,6 @@
 - [itteco/iframely](https://github.com/itteco/iframely) is the library behind Iframely
 - [fruit-loops](https://github.com/walmartlabs/fruit-loops) Walmart's isomorphic javascript environment
 - [CheerioBin](http://www.cheeriobin.intesso.com/) run Cheerio and jQuery commands simultaneously
-
+- [AkashaCMS](http://akashacms.com) is a content management system which produces static HTML files.  It uses Cheerio extensively for DOM manipulation of generated HTML pages before writing to disk.  Many custom tags exist, each of which is processed by calls to Cheerio, for example to retrieve data, and finally do the required DOM manipulation.
 ---
 Feel free to add your company or library using cheerio!
