@@ -1,6 +1,6 @@
 # Companies using cheerio in production
 
-- [Piyuh Dholariya](https://ppnectar.com) uses cheerio to scrape projects from different site.
+- [Piyuh Dholariya](http://www.ppnectar.com) uses cheerio to scrape projects from different site.
 - [AfterShip](https://www.aftership.com/) uses Cheerio to parse the couriers tracking results.
 - [Walmart](http://mobile.walmart.com/) uses Cheerio to host the server rendering of its mobile website
 - [Cloudup](http://cloudup.com) uses Cheerio to provide a better viewing experience for certain websites
