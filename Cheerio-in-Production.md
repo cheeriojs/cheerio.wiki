@@ -7,6 +7,7 @@
 - [Courseoff](https://courseoff.com) uses cheerio to scrape college course catalogs and schedule listings
 - [Iframely](https://iframely.com) uses cheerio to parse specific domains and generic patterns, such as microformats or oEmbed. Plus, to analyze detected embed codes, make it responsive, check SSL support, etc.
 - [Higher Ed Careers Canada](http://higheredcareers.ca) uses Cheerio automatically to verify details about job postings and to add "nofollow" to links in submitted HTML.
+- [Workray](https://www.workray.com/) uses Cheerio to parse Job Alert emails from Job Boards and extract the job listings, or extract application information from application confirmation emails.
 
 ## Libraries Built with cheerio
 
