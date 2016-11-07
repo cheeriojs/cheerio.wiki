@@ -19,6 +19,7 @@
 - [CheerioBin](http://www.cheeriobin.intesso.com/) run Cheerio and jQuery commands simultaneously
 - [AkashaCMS](http://akashacms.com) is a content management system which produces static HTML files.  It uses Cheerio extensively for DOM manipulation of generated HTML pages before writing to disk.  
 - [Postxml](https://github.com/postxml/postxml) is a tool for transforming html/xml with plugins based on cheerio.
+- [CheerioGetCssSelector](https://github.com/bertyhell/cheerio-get-css-selector) Extends cheerio to get a unique css selector for any cheerio element.
 
 
 ---
