@@ -20,7 +20,7 @@
 - [AkashaCMS](http://akashacms.com) is a content management system which produces static HTML files.  It uses Cheerio extensively for DOM manipulation of generated HTML pages before writing to disk.  
 - [Postxml](https://github.com/postxml/postxml) is a tool for transforming html/xml with plugins based on cheerio.
 - [CheerioGetCssSelector](https://github.com/bertyhell/cheerio-get-css-selector) Extends cheerio to get a unique css selector for any cheerio element.
-- [jsonframe-cheerio](https://github.com/gahabeen/jsonframe-cheerio) brings an crazy simple way to input/output json structured data
+- [jsonframe-cheerio](https://github.com/gahabeen/jsonframe-cheerio) brings a crazy simple way to input/output json structured data
 
 
 ---
