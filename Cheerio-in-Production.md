@@ -9,6 +9,7 @@
 - [Higher Ed Careers Canada](http://higheredcareers.ca) uses Cheerio automatically to verify details about job postings and to add "nofollow" to links in submitted HTML.
 - [Workray](https://www.workray.com/) uses Cheerio to parse Job Alert emails from Job Boards and extract the job listings, or extract application information from application confirmation emails.
 - [BotFactory](https://botfactory.info/) uses Cheerio to parse wishlists from Amazon, AliExpress as well as couriers tracking results
+- [ZenLocator](https://zenlocator.com/) uses Cheerio to strip out JavaScript from customer templates, and in pre-rendering custom dashboard controls.
 
 ## Libraries Built with cheerio
 
