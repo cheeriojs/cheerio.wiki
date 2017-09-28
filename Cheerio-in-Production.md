@@ -23,6 +23,7 @@
 - [Postxml](https://github.com/postxml/postxml) is a tool for transforming html/xml with plugins based on cheerio.
 - [CheerioGetCssSelector](https://github.com/bertyhell/cheerio-get-css-selector) Extends cheerio to get a unique css selector for any cheerio element.
 - [jsonframe-cheerio](https://github.com/gahabeen/jsonframe-cheerio) brings a crazy simple way to input/output json structured data
+- [temme](https://github.com/shinima/temme) Concise and convenient jQuery-like selector for node crawlers.
 
 
 ---
