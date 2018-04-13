@@ -24,7 +24,7 @@
 - [CheerioGetCssSelector](https://github.com/bertyhell/cheerio-get-css-selector) Extends cheerio to get a unique css selector for any cheerio element.
 - [jsonframe-cheerio](https://github.com/gahabeen/jsonframe-cheerio) brings a crazy simple way to input/output json structured data
 - [temme](https://github.com/shinima/temme) Concise and convenient jQuery-like selector for node crawlers.
-
+- [Jason the Miner](https://github.com/mawrkus/jason-the-miner) Jason the Miner harvests data at the <html> mine. Cheerio enables Jason to express simple yet powerful schemas definition allowing DOM element selection, matching and extraction.
 
 ---
 Feel free to add your company or library using cheerio!
