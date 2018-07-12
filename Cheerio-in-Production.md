@@ -26,6 +26,7 @@
 - [jsonframe-cheerio](https://github.com/gahabeen/jsonframe-cheerio) brings a crazy simple way to input/output json structured data
 - [temme](https://github.com/shinima/temme) Concise and convenient jQuery-like selector for node crawlers.
 - [Jason the Miner](https://github.com/mawrkus/jason-the-miner) harvests data at the \<html\> mine. Cheerio enables Jason to express simple yet powerful schemas definition allowing DOM element selection, matching and extraction.
+- [SeaSite](https://github.com/holtwick/seasite) New approach to simple static website generation using jQuery-like selectors. Convenient predefined plugins and tasks solve every-day problems for complex website building.
 
 ---
 Feel free to add your company or library using cheerio!
