@@ -28,6 +28,7 @@
 - [Jason the Miner](https://github.com/mawrkus/jason-the-miner) harvests data at the \<html\> mine. Cheerio enables Jason to express simple yet powerful schemas definition allowing DOM element selection, matching and extraction.
 - [SeaSite](https://github.com/holtwick/seasite) New approach to simple static website generation using jQuery-like selectors. Convenient predefined plugins and tasks solve every-day problems for complex website building.
 - [icsd-scraper](https://github.com/yannisalexiou/icsd-scraper) Retrieves details about professors and courses from University of the Aegean department ICSD to help students to their academic projects. It uses Cheerio for DOM manipulation and data collection.
+- [Tumblweed](https://github.com/thislooksfun/tumblweed) is a fully cross-platform Tumblr blog downloader, using Cheerio to scrape posts to extract embedded media for download.
 
 ---
 Feel free to add your company or library using cheerio!
