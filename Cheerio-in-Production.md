@@ -11,6 +11,7 @@
 - [Workray](https://www.workray.com/) uses Cheerio to parse Job Alert emails from Job Boards and extract the job listings, or extract application information from application confirmation emails.
 - [BotFactory](https://botfactory.info/) uses Cheerio to parse wishlists from Amazon, AliExpress as well as couriers tracking results
 - [ZenLocator](https://zenlocator.com/) uses Cheerio to strip out JavaScript from customer templates, and in pre-rendering custom dashboard controls.
+- [GitHub Trending API](https://github.com/huchenme/github-trending-api) uses Cheerio to scraped GitHub trending projects.
 
 ## Libraries Built with cheerio
 
