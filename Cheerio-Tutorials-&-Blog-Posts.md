@@ -11,6 +11,7 @@
 - [Basic web scraping with Node.js and Cheerio.js](http://www.nodejsconnect.com/blog/articles/basic-web-scraping-nodejs-and-cheeriojs)
 - [Webscraping with NodeJS and Cheerio](https://medium.com/@adinugroho/webscraping-with-nodejs-and-cheerio-c3971611736a)
 - [Scraping a web page in Node with Cheerio](https://www.raymondcamden.com/2016/11/30/scraping-a-web-page-in-node-with-cheerio)
+- [How to scrape any website and build an API using cheerio.js](https://medium.com/@chen/how-to-scrape-any-website-and-build-an-api-using-cheerio-js-6a3f0c651d2e?postPublishedType=initial)
 
 ---
 
