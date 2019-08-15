@@ -13,6 +13,7 @@
 - [ZenLocator](https://zenlocator.com/) uses Cheerio to strip out JavaScript from customer templates, and in pre-rendering custom dashboard controls.
 - [GitHub Trending API](https://github.com/huchenme/github-trending-api) uses Cheerio to scraped GitHub trending projects.
 - [InspectorHub](https://github.com/13banda/doom) uses Cheerio to parse the e commerce top products
+- [Vingle](https://www.vingle.net) uses Cheerio to detect suspicious content, and to parse XML-based content data.
 
 ## Libraries Built with cheerio
 
