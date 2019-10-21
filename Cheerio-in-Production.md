@@ -32,6 +32,7 @@
 - [SeaSite](https://github.com/holtwick/seasite) New approach to simple static website generation using jQuery-like selectors. Convenient predefined plugins and tasks solve every-day problems for complex website building.
 - [icsd-scraper](https://github.com/yannisalexiou/icsd-scraper) Retrieves details about professors and courses from University of the Aegean department ICSD to help students to their academic projects. It uses Cheerio for DOM manipulation and data collection.
 - [Tumblweed](https://github.com/thislooksfun/tumblweed) is a fully cross-platform Tumblr blog downloader, using Cheerio to scrape posts to extract embedded media for download.
+- [Typi](https://github.com/theabbie/test) is a scraper that uses headless browser along with cheerio to scrape anything that can be viewed by a real user
 
 ---
 Feel free to add your company or library using cheerio!
