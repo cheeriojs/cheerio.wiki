@@ -1,6 +1,6 @@
 # Companies using cheerio in production
 
-- [Cake Shop API] uses Cheerio to parse scraped websites
+- [Sysco Labs](https://syscolabs.lk/) uses Cheerio to parse scraped websites
 - [Scraper API](https://www.scraperapi.com) uses Cheerio to parse scraped websites
 - [AfterShip](https://www.aftership.com/) uses Cheerio to parse the couriers tracking results.
 - [Walmart](http://mobile.walmart.com/) uses Cheerio to host the server rendering of its mobile website
