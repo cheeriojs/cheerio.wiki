@@ -34,6 +34,7 @@
 - [icsd-scraper](https://github.com/yannisalexiou/icsd-scraper) Retrieves details about professors and courses from University of the Aegean department ICSD to help students to their academic projects. It uses Cheerio for DOM manipulation and data collection.
 - [Tumblweed](https://github.com/thislooksfun/tumblweed) is a fully cross-platform Tumblr blog downloader, using Cheerio to scrape posts to extract embedded media for download.
 - [Typi](https://github.com/theabbie/test) is a scraper that uses headless browser along with cheerio to scrape anything that can be viewed by a real user
+- [@luxdamore/nuxt-prune-html](https://github.com/LuXDAmore/nuxt-prune-html) Nuxt module to prune html before sending it to the browser (it removes elements matching CSS selector(s)), useful for boosting performance showing a different HTML for bots by removing all the scripts with dynamic rendering.
 
 ---
 Feel free to add your company or library using cheerio!
