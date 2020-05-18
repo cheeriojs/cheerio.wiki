@@ -15,6 +15,7 @@
 - [GitHub Trending API](https://github.com/huchenme/github-trending-api) uses Cheerio to scrape GitHub trending projects.
 - [InspectorHub](https://github.com/13banda/doom) uses Cheerio to parse the e commerce top products
 - [Vingle](https://www.vingle.net) uses Cheerio to detect suspicious content, and to parse XML-based content data.
+- [OWEB](https://oweb.co.za) uses Cheerio to parse scraped websites.
 
 ## Libraries Built with cheerio
 
