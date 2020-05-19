@@ -7,14 +7,14 @@
 <!-- Teach your server HTML. -->
 把HTML告诉你的服务器.
 ```js
-var cheerio = require('cheerio'),
-    $ = cheerio.load('<h2 class="title">Hello world</h2>');
+const cheerio = require('cheerio');
+const $ = cheerio.load('<h2 class="title">Hello world</h2>');
 
 $('h2.title').text('Hello there!');
 $('h2').addClass('welcome');
 
 $.html();
-//=> <h2 class="title welcome">Hello there!</h2>
+//=> <html><head></head><body><h2 class="title welcome">Hello there!</h2></body></html>
 ```
 
 <!-- ## Installation -->
