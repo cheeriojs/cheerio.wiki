@@ -17,6 +17,7 @@
 - [Vingle](https://www.vingle.net) uses Cheerio to detect suspicious content, and to parse XML-based content data.
 - [OWEB](https://oweb.co.za) uses Cheerio to parse scraped websites.
 - [Affiliate Stats Tracker](https://www.affiliatestatstracker.com/) uses Cheerio to extract data scraped using Puppeteer.
+- [REVOL](https://revol.news) uses Cheerio to parse scraped websites
 
 ## Libraries Built with cheerio
 
