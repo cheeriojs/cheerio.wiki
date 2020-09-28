@@ -18,6 +18,7 @@
 - [OWEB](https://oweb.co.za) uses Cheerio to parse scraped websites.
 - [Affiliate Stats Tracker](https://www.affiliatestatstracker.com/) uses Cheerio to extract data scraped using Puppeteer.
 - [REVOL](https://revol.news) uses Cheerio to parse scraped websites
+- [Remotehour](https://remotehour.com) uses Cheerio to modify meta attributes
 
 ## Libraries Built with cheerio
 
