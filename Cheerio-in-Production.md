@@ -19,6 +19,7 @@
 - [Affiliate Stats Tracker](https://www.affiliatestatstracker.com/) uses Cheerio to extract data scraped using Puppeteer.
 - [REVOL](https://revol.news) uses Cheerio to parse scraped websites
 - [Remotehour](https://remotehour.com) uses Cheerio to modify meta attributes
+- [Talon](https://talonhealthtech.com) uses Cheerio to parse insurance carrier and health plan portals.
 
 ## Libraries Built with cheerio
 
