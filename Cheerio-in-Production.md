@@ -1,5 +1,6 @@
 # Companies using cheerio in production
 
+- [The Old Net](https://theoldnet.com) uses Cheerio to remove modern JavaScript that would break vintage computer web browsers.
 - [Sysco Labs](https://syscolabs.lk/) uses Cheerio to parse scraped websites
 - [Scraper API](https://www.scraperapi.com) uses Cheerio to parse scraped websites
 - [AfterShip](https://www.aftership.com/) uses Cheerio to parse the couriers tracking results.
