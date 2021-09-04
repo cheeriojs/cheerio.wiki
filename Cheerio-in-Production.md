@@ -43,6 +43,7 @@
 - [@luxdamore/nuxt-prune-html](https://github.com/LuXDAmore/nuxt-prune-html) Nuxt module to prune html before sending it to the browser (it removes elements matching CSS selector(s)), useful for boosting performance showing a different HTML for bots by removing all the scripts with dynamic rendering.
 - [scrapio](https://github.com/rikkertkoppes/scrapio) is a very simple json template based scraper, using cheerio.
 - [iam-floyd](https://github.com/udondan/iam-floyd) uses Cheerio to generate code from the AWS documentation
+- [cairn](https://github.com/wabarc/cairn) an npm package and CLI tool for saving the web page as a single HTML file.
 
 ---
 Feel free to add your company or library using cheerio!
