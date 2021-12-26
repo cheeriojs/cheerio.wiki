@@ -8,7 +8,7 @@
 把HTML告诉你的服务器.
 ```js
 const cheerio = require('cheerio');
-const $ = cheerio.load('<h2 class="title">Hello world</h2>');
+const $ = cheerio.load('<h2 class="title">Hello world</h2>');s
 
 $('h2.title').text('Hello there!');
 $('h2').addClass('welcome');
