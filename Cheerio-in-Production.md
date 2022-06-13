@@ -46,7 +46,7 @@
 - [scrapio](https://github.com/rikkertkoppes/scrapio) is a very simple json template based scraper, using cheerio.
 - [iam-floyd](https://github.com/udondan/iam-floyd) uses Cheerio to generate code from the AWS documentation
 - [cairn](https://github.com/wabarc/cairn) an npm package and CLI tool for saving the web page as a single HTML file.
-- [@get-set-fetch/scraper][https://github.com/get-set-fetch/scraper] - web scraper supporting multiple databases and headless clients
+- [@get-set-fetch/scraper](https://github.com/get-set-fetch/scraper) - web scraper supporting multiple databases and headless clients
 
 ---
 Feel free to add your company or library using cheerio!
