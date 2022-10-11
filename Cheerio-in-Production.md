@@ -23,6 +23,7 @@
 - [Talon](https://talonhealthtech.com) uses Cheerio to parse insurance carrier and health plan portals.
 - [BikeSleepBike](https://bikesleepbike.com) uses Cheerio to parse blog posts about bikepacking and bicycle travel.
 - [JishinAlert](https://jishinalert.pages.dev) uses Cheerio to parse scraped disaster prevention data from government sources such as NHK, National Research Institute for Earth Science and Disaster Resilience (NIED), and the Japan Meteorological Agency.
+- [Tibbo](https://tibbo.com) uses Cheerio to parse XML files and output HTML topics for its documentation platform.
 
 ## Libraries Built with cheerio
 
