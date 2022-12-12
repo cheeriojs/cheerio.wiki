@@ -24,6 +24,7 @@
 - [BikeSleepBike](https://bikesleepbike.com) uses Cheerio to parse blog posts about bikepacking and bicycle travel.
 - [JishinAlert](https://jishinalert.pages.dev) uses Cheerio to parse scraped disaster prevention data from government sources such as NHK, National Research Institute for Earth Science and Disaster Resilience (NIED), and the Japan Meteorological Agency.
 - [Tibbo](https://tibbo.com) uses Cheerio to parse XML files and output HTML topics for its documentation platform.
+- [ScrapeNinja](https://scrapeninja.net) uses Cheerio to extract JSON data from scraped web pages (from Puppeteer rendered web pages, as well), and provides free [Cheerio Sandbox](https://scrapeninja.net/cheerio-sandbox) for quick Cheerio syntax testing in browser (think regex101 for cheerio).
 
 ## Libraries Built with cheerio
 
