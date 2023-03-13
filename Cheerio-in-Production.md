@@ -49,6 +49,7 @@
 - [iam-floyd](https://github.com/udondan/iam-floyd) uses Cheerio to generate code from the AWS documentation
 - [cairn](https://github.com/wabarc/cairn) an npm package and CLI tool for saving the web page as a single HTML file.
 - [@get-set-fetch/scraper](https://github.com/get-set-fetch/scraper) - web scraper supporting multiple databases and headless clients
+- [The Distance App Developers](https://thedistance.co.uk) - for pulling clients' web data into their app solutions (via AWS Lambda)
 
 ---
 Feel free to add your company or library using cheerio!
