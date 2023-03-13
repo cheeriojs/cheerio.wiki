@@ -25,6 +25,7 @@
 - [JishinAlert](https://jishinalert.pages.dev) uses Cheerio to parse scraped disaster prevention data from government sources such as NHK, National Research Institute for Earth Science and Disaster Resilience (NIED), and the Japan Meteorological Agency.
 - [Tibbo](https://tibbo.com) uses Cheerio to parse XML files and output HTML topics for its documentation platform.
 - [ScrapeNinja](https://scrapeninja.net) uses Cheerio to extract JSON data from scraped web pages (from Puppeteer rendered web pages, as well), and provides free [Cheerio Sandbox](https://scrapeninja.net/cheerio-sandbox) for quick Cheerio syntax testing in browser (think regex101 for cheerio).
+- [The Distance App Developers](https://thedistance.co.uk) - for pulling clients' web data into their app solutions (via AWS Lambda).
 
 ## Libraries Built with cheerio
 
@@ -49,7 +50,6 @@
 - [iam-floyd](https://github.com/udondan/iam-floyd) uses Cheerio to generate code from the AWS documentation
 - [cairn](https://github.com/wabarc/cairn) an npm package and CLI tool for saving the web page as a single HTML file.
 - [@get-set-fetch/scraper](https://github.com/get-set-fetch/scraper) - web scraper supporting multiple databases and headless clients
-- [The Distance App Developers](https://thedistance.co.uk) - for pulling clients' web data into their app solutions (via AWS Lambda)
 
 ---
 Feel free to add your company or library using cheerio!
