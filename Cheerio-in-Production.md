@@ -50,6 +50,7 @@
 - [iam-floyd](https://github.com/udondan/iam-floyd) uses Cheerio to generate code from the AWS documentation
 - [cairn](https://github.com/wabarc/cairn) an npm package and CLI tool for saving the web page as a single HTML file.
 - [@get-set-fetch/scraper](https://github.com/get-set-fetch/scraper) - web scraper supporting multiple databases and headless clients
+- [ees-announcements-scraper-v2](https://github.com/yannisalexiou/ees-announcements-scraper-v2) provides effortless access to the most recent Engineering - Economics Master's Programme announcements from the National Technical University of Athens site.
 
 ---
 Feel free to add your company or library using cheerio!
