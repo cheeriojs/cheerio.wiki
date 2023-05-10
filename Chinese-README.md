@@ -31,7 +31,7 @@ cheerio实现了核心jQuery的子集。cheerio会从jQuery库中删除所有DOM
 <!-- __&#991; Blazingly fast:__ -->
 __&#991; 非常快:__
 <!-- Cheerio works with a very simple, consistent DOM model. As a result parsing, manipulating, and rendering are incredibly efficient. Preliminary end-to-end benchmarks suggest that cheerio is about __8x__ faster than JSDOM. -->
-cheerio使用一个非常简单的、一致的DOM模型。作为一个结果分析、处理和呈现的工具非常有效。基础的端到端基准测试显示其速度是JSDOM的__8x__倍。
+cheerio使用一个非常简单的、一致的DOM模型。作为一个结果分析、处理和呈现的工具非常有效。基础的端到端基准测试显示其速度是JSDOM的 __8x__ 倍。
 
 <!-- __&#10049; Incredibly flexible:__ -->
 __&#10049; 非常的灵活:__
