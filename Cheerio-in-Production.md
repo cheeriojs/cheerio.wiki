@@ -52,6 +52,7 @@
 - [cairn](https://github.com/wabarc/cairn) an npm package and CLI tool for saving the web page as a single HTML file.
 - [@get-set-fetch/scraper](https://github.com/get-set-fetch/scraper) - web scraper supporting multiple databases and headless clients
 - [ees-announcements-scraper-v2](https://github.com/yannisalexiou/ees-announcements-scraper-v2) provides effortless access to the most recent Engineering - Economics Master's Programme announcements from the National Technical University of Athens site.
+- [Fredy](https://github.com/orangecoding/fredy) Fredy will constantly scrape new listings on real estate pages like Immoscout or Immowelt and send new results to you, so that you can focus on more important things in life ;).
 
 ---
 Feel free to add your company or library using cheerio!
