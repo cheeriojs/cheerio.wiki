@@ -1,5 +1,6 @@
 # Companies using cheerio in production
 
+- [Weiji Lab srl](https://wejii.it) uses cheerio to process EPUB and other html-based editorial contents.
 - [The Old Net](https://theoldnet.com) uses Cheerio to remove modern JavaScript that would break vintage computer web browsers.
 - [Sysco Labs](https://syscolabs.lk/) uses Cheerio to parse scraped websites
 - [Scraper API](https://www.scraperapi.com) uses Cheerio to parse scraped websites
