@@ -3,6 +3,7 @@
 - [Weiji Lab srl](https://weiji.it) uses cheerio to process EPUB and other html-based editorial contents.
 - [The Old Net](https://theoldnet.com) uses Cheerio to remove modern JavaScript that would break vintage computer web browsers.
 - [Sysco Labs](https://syscolabs.lk/) uses Cheerio to parse scraped websites
+- [Cre8teGPT](https://www.cre8tegpt.com) uses cheerio for website, article, and sitemap generation.
 - [Scraper API](https://www.scraperapi.com) uses Cheerio to parse scraped websites
 - [AfterShip](https://www.aftership.com/) uses Cheerio to parse the couriers tracking results.
 - [Walmart](http://mobile.walmart.com/) uses Cheerio to host the server rendering of its mobile website
