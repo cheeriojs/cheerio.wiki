@@ -19,7 +19,9 @@ $.html();
 
 <!-- ## Installation -->
 ## 安装
-`npm install cheerio`
+```bash
+npm install cheerio
+```
 
 <!-- ## Features -->
 ## 特点
