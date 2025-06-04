@@ -29,6 +29,8 @@
 - [ScrapeNinja](https://scrapeninja.net) uses Cheerio to extract JSON data from scraped web pages (from Puppeteer rendered web pages, as well), and provides free [Cheerio Sandbox](https://scrapeninja.net/cheerio-sandbox) for quick Cheerio syntax testing in browser (think regex101 for cheerio).
 - [The Distance App Developers](https://thedistance.co.uk) - for pulling clients' web data into their app solutions (via AWS Lambda).
 - [promptmate.io](https://promptmate.io) - enrich LLMs such as ChatGPT with structured data via Cheerio.
+- [Brand.dev](https://brand.dev/) uses Cheerio to parse the scraped websites
+
 
 ## Libraries Built with cheerio
 
