@@ -1,11 +1,11 @@
 # cheerio [![Build Status](https://secure.travis-ci.org/cheeriojs/cheerio.svg?branch=master)](http://travis-ci.org/cheeriojs/cheerio) [![Coverage](http://img.shields.io/coveralls/cheeriojs/cheerio.svg?branch=master&style=flat)](https://coveralls.io/r/cheeriojs/cheerio) [![Join the chat at https://gitter.im/cheeriojs/cheerio](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/cheeriojs/cheerio?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 <!-- Fast, flexible, and lean implementation of core jQuery designed specifically for the server. -->
-为服务器特别定制的，快速、灵活、实施的jQuery核心实现.
+专为服务器(后端)开发的，快速、灵活、有效的jQuery核心实现.
 <!-- ## Introduction -->
 ## 介绍
 <!-- Teach your server HTML. -->
-把HTML告诉你的服务器.
+将HTML文本告诉你的服务器.
 ```js
 const cheerio = require('cheerio');
 const $ = cheerio.load('<h2 class="title">Hello world</h2>');
@@ -26,49 +26,49 @@ npm install cheerio
 <!-- ## Features -->
 ## 特点
 <!-- __&#10084; Familiar syntax:__ -->
-__&#10084; 相似的语法:__
+__&#10084; (与jQuery)相似的语法:__
 <!-- Cheerio implements a subset of core jQuery. Cheerio removes all the DOM inconsistencies and browser cruft from the jQuery library, revealing its truly gorgeous API. -->
-cheerio实现了核心jQuery的子集。cheerio会从jQuery库中删除所有DOM矛盾和浏览器的尴尬部分,展示她真正华丽的API。
+cheerio实现了核心jQuery的子集。cheerio会从jQuery库中删除所有DOM矛盾以及浏览器的尴尬部分,展现它真正完美的API。
 
 <!-- __&#991; Blazingly fast:__ -->
 __&#991; 非常快:__
 <!-- Cheerio works with a very simple, consistent DOM model. As a result parsing, manipulating, and rendering are incredibly efficient. Preliminary end-to-end benchmarks suggest that cheerio is about __8x__ faster than JSDOM. -->
-cheerio使用一个非常简单的、一致的DOM模型。作为一个结果分析、处理和呈现的工具非常有效。基础的端到端基准测试显示其速度是JSDOM的 __8x__ 倍。
+cheerio使用一个非常简单且一致的DOM模型。将其作为一个用于结果分析、处理以及呈现的工具非常有效。基础的端到端基准测试显示其速度为JSDOM的 __8x__ 倍。
 
 <!-- __&#10049; Incredibly flexible:__ -->
-__&#10049; 非常的灵活:__
+__&#10049; 非常灵活:__
 <!-- Cheerio wraps around @FB55's forgiving [htmlparser2](https://github.com/fb55/htmlparser2/). Cheerio can parse nearly any HTML or XML document. -->
-cheerio基于 @FB55's forgiving [htmlparser2](https://github.com/fb55/htmlparser2/)。cheerio可以解析几乎任何HTML或XML文档。
+cheerio基于 @FB55's forgiving [htmlparser2](https://github.com/fb55/htmlparser2/)。这使得cheerio可以解析几乎任何HTML或XML文档。
 
 <!-- ## What about JSDOM? -->
 ## 关于JSDOM?
 <!-- I wrote cheerio because I found myself increasingly frustrated with JSDOM. For me, there were three main sticking points that I kept running into again and again: -->
-我写cheerio主要是因为我发现我自己对JSDOM非常失望。对我来说,主要有三个点让我一直耿耿于怀:
+我之所以开发了cheerio主要是因为我发现我自己对JSDOM非常失望。于我而言,(JSDOM)主要有三个点令我一直耿耿于怀:
 
 <!-- __&#8226; JSDOM's built-in parser is too strict:__ -->
-__&#8226; JSDOM内建的解析太严格:__
+__&#8226; JSDOM内置的解析器过于严格:__
   
-  JSDOM捆绑的HTML解析器不能处理今天许多流行的网站。
+  JSDOM内置的HTML解析器无法处理现今许多流行的网站。
 
 <!-- __&#8226; JSDOM is too slow:__ -->
 __&#8226; JSDOM 太慢了:__
 <!-- Parsing big websites with JSDOM has a noticeable delay. -->
-解析大网站JSDOM有明显的延迟。
+使用JSDOM解析大网站时有着明显的延迟。
 
 <!-- __&#8226; JSDOM feels too heavy:__ -->
 __&#8226; JSDOM 太笨重了:__
 <!-- The goal of JSDOM is to provide an identical DOM environment as what we see in the browser. I never really needed all this, I just wanted a simple, familiar way to do HTML manipulation. -->
-JSDOM的目标是提供一个正如我们在浏览器中所看到的相同DOM环境。我从未真正需要所有这些,我只是想要一个简单,熟悉HTML操作方法。
+JSDOM的设计旨在提供一个正如我们在浏览器中所看到的相同DOM环境。我从未真正需要过所有这些,我只是想要一个简单且熟悉的HTML操作方法。
 
 <!-- ## When I would use JSDOM -->
-## 我什么时候会使用JSDOM
+## 什么时候我应该使用JSDOM
 
 <!-- Cheerio will not solve all your problems. I would still use JSDOM if I needed to work in a browser-like environment on the server, particularly if I wanted to automate functional tests. -->
-cheerio不能解决你所有的问题。我仍然会使用JSDOM如果我需要工作在服务器上的浏览器环境中,特别是如果我想自动化功能测试。
+cheerio无法解决你所有的问题。我仍然会使用JSDOM如果我需要工作在服务器(后端)的浏览器环境中,特别是如果我想进行自动化功能测试。
 ## API
 
 <!-- ### Markup example we'll be using: -->
-### 我们会一直使用以下例子:
+### 举个栗子<!-- homophonic -->:
 
 ```html
 <ul id="fruits">
@@ -79,16 +79,16 @@ cheerio不能解决你所有的问题。我仍然会使用JSDOM如果我需要�
 ```
 
 <!-- This is the HTML markup we will be using in all of the API examples. -->
-这是在所有的API例子中一直要使用的HTML例子。
+接下来的内容我们都会以这段HTML为例  
 
 <!-- ### Loading -->
-### 加载
+### 加载HTML
 
 <!-- First you need to load in the HTML. This step in jQuery is implicit, since jQuery operates on the one, baked-in DOM. With Cheerio, we need to pass in the HTML document. -->
-首先你需要加载HTML。jQuery的这一步是必须的,因为一个jQuery运行,常用DOM。在cheerio中,我们需要把HTML document传进去。
+首先你需要加载HTML。在jQuery中这一步是必须的,因为一个jQuery要想运行,就常常需要用到DOM。在cheerio中,我们需要把HTML document传进去。
 
 <!-- This is the _preferred_ method: -->
-这是首选的方法:
+加载HTML请首选此方法:
 
 ```js
 var cheerio = require('cheerio'),
@@ -104,7 +104,7 @@ $('ul', '<ul id="fruits">...</ul>');
 ```
 
 <!-- Or as the root: -->
-或作为根:
+又或作为根(root):
 
 ```js
 $ = require('cheerio');
@@ -113,7 +113,7 @@ $('li', 'ul', '<ul id="fruits">...</ul>');
 
 <!-- You can also pass an extra object to `.load()` if you need to modify any -->
 <!-- of the default parsing options: -->
-如果你需要修改默认的解析选项你也可以传一个额外的对象给`.load()`:
+如果你需要修改默认的解析设置你也可以传递一个额外的对象给`.load()`:
 
 ```js
 $ = cheerio.load('<ul id="fruits">...</ul>', {
@@ -123,7 +123,7 @@ $ = cheerio.load('<ul id="fruits">...</ul>', {
 ```
 
 <!-- These parsing options are taken directly from [htmlparser2](https://github.com/fb55/htmlparser2/wiki/Parser-options), therefore any options that can be used in `htmlparser2` are valid in cheerio as well. The default options are: -->
-这些解析选项直接取自[htmlparser2](https://github.com/fb55/htmlparser2/wiki/Parser-options),因此也可以在cheerio中使用任何在`htmlparser2`中有效的选项。默认的选项是:
+这些解析选项直接取自[htmlparser2](https://github.com/fb55/htmlparser2/wiki/Parser-options),因此你也可以在cheerio中使用任何在`htmlparser2`中有用的选项(设置)。默认的选项(设置)是:
 
 ```js
 {
@@ -136,22 +136,22 @@ $ = cheerio.load('<ul id="fruits">...</ul>', {
 
 <!-- For a full list of options and their effects, see [this](https://github.com/fb55/DomHandler) and -->
 <!-- [htmlparser2's options](https://github.com/fb55/htmlparser2/wiki/Parser-options). -->
-至于一个完整的选项列表和他们的影响,看 [this](https://github.com/fb55/DomHandler)和
+至于一个完整的选项列表和他们的影响,请看 [这里](https://github.com/fb55/DomHandler)和
 [htmlparser2's options](https://github.com/fb55/htmlparser2/wiki/Parser-options).
 
 <!-- ### Selectors -->
-### 选择器
+### 元素选择器
 
 <!-- Cheerio's selector implementation is nearly identical to jQuery's, so the API is very similar. -->
-cheerio和jQuery选择器的实现几乎是相同的,所以API非常相似。
+cheerio和jQuery选择器的实现几乎是相同的,因此API非常相似。
 
 #### $( selector, [context], [root] )
 <!-- `selector` searches within the `context` scope which searches within the `root` scope. `selector` and `context` can be a string expression, DOM Element, array of DOM elements, or cheerio object. `root` is typically the HTML document string. -->
 
 <!-- This selector method is the starting point for traversing and manipulating the document. Like jQuery, it's the primary method for selecting elements in the document, but unlike jQuery it's built on top of the CSSSelect library, which implements most of the Sizzle selectors. -->
-`selector` 在 `root` 的范围内搜索 `context` 。`selector`和`context`可以是一个字符串表达式,DOM元素,DOM元素的数组,或cheerio对象。`root` 通常是HTML文档字符串。
+`selector` 在 `root` 的范围内搜索 `context` 。`selector`和`context`可以是一个字符串表达式,DOM元素,DOM元素的数组,或cheerio对象。`root` 通常为HTML文档字符串。
 
-这个选择器方法的出发点是遍历和操作文档。就像jQuery,它是选择文档中元素的主要方法,但不像jQuery它基于CSSSelect库来实现大部分的选择器。
+开发这个选择器方法的出发点是用来遍历和操作文档。就像jQuery,它是选择文档中元素的主要方法,但和jQuery不同的是，它是基于CSSSelect库来实现大部分的选择器的。
 
 ```js
 $('.apple', '#fruits').text()
@@ -167,11 +167,11 @@ $('li[class=orange]').html()
 <!-- ### Attributes -->
 ### 属性
 <!-- Methods for getting and modifying attributes. -->
-获取和修改属性的方法。
+用于获取和修改属性的方法们。
 
 #### .attr( name, value )
 <!-- Method for getting and setting attributes. Gets the attribute value for only the first element in the matched set. If you set an attribute's value to `null`, you remove that attribute. You may also pass a `map` and `function` like jQuery. -->
-获取和设置属性的方法。在匹配集合中只能获取的第一个元素的属性值。如果你把属性值设置为空，就会删除该属性。你也可以像jQuery函数一样通过传递`键值` 和 `函数`来设置。
+用于获取和设置属性的方法。在匹配集合中只能获取的第一个元素的属性值。如果你把属性值设置为空，就会删除该属性。你也可以像jQuery一样通过传递`键值` 和 `函数`来设置。
 
 ```js
 $('ul').attr('id')
@@ -181,11 +181,11 @@ $('.apple').attr('id', 'favorite').html()
 //=> <li class="apple" id="favorite">Apple</li>
 ```
 
-> See http://api.jquery.com/attr/ for more information
+> 详见 http://api.jquery.com/attr/
 
 #### .prop( name, value )
 <!-- Method for getting and setting properties. Gets the property value for only the first element in the matched set. -->
-获取和设置属性的方法。获取唯一匹配集的第一元素的属性值。
+用于获取和设置属性的方法。用于获取唯一匹配集的第一元素的属性值。
 
 ```js
 $('input[type="checkbox"]').prop('checked')
@@ -195,7 +195,7 @@ $('input[type="checkbox"]').prop('checked', true).val()
 //=> ok
 ```
 
-> See http://api.jquery.com/prop/ for more information
+> 详见 http://api.jquery.com/prop/
 
 #### .data( name, value )
 <!-- Method for getting and setting data attributes. Gets or sets the data attribute value for only the first element in the matched set. -->
